@@ -33,3 +33,6 @@ Developed practical skills in data cleaning, data analysis, data visualization a
 - `excel superstore dashboard.xlsx`
 
 **Project Status:** Completed
+## Dashboard Preview
+
+![Superstore Sales Dashboard](dashboard-preview.png.png)
